@@ -20,5 +20,3 @@ python <year>/day<n>/a.py <year>/day<n>/input.txt
 | Day | Title | Part 1 | Part 2 |
 | --- | --- | --- | --- |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [`a.py`](2026/day1/a.py) | [`b.py`](2026/day1/b.py) |
-
-Day 1 takes a list of container IDs. Part 1 multiplies the three IDs that appear most often. Part 2 multiplies the three that appear least often. Both scripts print the three IDs they selected and then their product. `sample_input.txt` is the example from the puzzle page.
