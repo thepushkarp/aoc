@@ -20,3 +20,4 @@ python <year>/day<n>/a.py <year>/day<n>/input.txt
 | Day | Title | Part 1 | Part 2 |
 | --- | --- | --- | --- |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [`a.py`](2026/day1/a.py) | [`b.py`](2026/day1/b.py) |
+| 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [`a.py`](2026/day2/a.py) | [`b.py`](2026/day2/b.py) |
